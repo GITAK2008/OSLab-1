@@ -1,0 +1,9 @@
+﻿<Application x:Class="OSLab1.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:local="clr-namespace:OSLab1"
+             StartupUri="View\MainWindow.xaml">
+    <Application.Resources>
+         
+    </Application.Resources>
+</Application>
